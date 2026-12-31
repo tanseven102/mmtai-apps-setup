@@ -35,7 +35,7 @@ The apps never upload anything. You watch the video and upload it yourself. Nobo
 Updates: open **My apps**. When there is a new version, click **Update**. Videos, KEYs and settings stay.
 
 ## Tiếng Việt
-1. Tải file ở trên rồi mở. Nếu Windows báo đã bảo vệ máy, bấm **Thông tin thêm** rồi **Vẫn chạy**, vì file chưa mua chữ ký số.
+1. Tải file ở trên rồi mở. Nếu Windows báo đã bảo vệ máy, bấm **Thông tin thêm** rồi **Chạy dù thế nào đi nữa**, vì file chưa mua chữ ký số.
 2. Bấm **Cài đặt**. Không cần cài Python, Node hay gì khác.
 3. MMTAI Apps tự mở. Bấm **Chép mã** để lấy mã máy, gửi người bán, nhận **KEY** rồi dán vào. Mỗi KEY mở một app trên một máy, dùng mãi.
 4. Vào **Cài đặt**: nhập khoá giọng đọc MMTAI ([voice.mmtai.app](https://voice.mmtai.app)), rồi bấm Claude hoặc Codex. Máy chưa có thì nút đó tự cài và mở chỗ đăng nhập.
